@@ -1,3 +1,5 @@
+> **Note:** This project is no longer actively developed. The code and releases stay available.
+
 # whatgrew
 
 Yesterday there were 40 GB free, today there are 5, and you installed nothing. Programs like WinDirStat show what is **big**. `whatgrew` remembers your disk and shows what **grew**. This is what it can look like:
