@@ -20,6 +20,13 @@ Smaller now:
 
 Every line stands for its own bytes, nothing is counted twice, and the folder is as exact as it makes sense. For about 35 well-known places it says what they are and how to make them smaller safely. It never deletes anything itself.
 
+With [Scoop](https://scoop.sh):
+
+```
+scoop bucket add z00 https://github.com/z00mggwp/scoop-bucket
+scoop install z00/whatgrew
+```
+
 ## Use
 
 Download the file for your system from [Releases](https://github.com/z00mggwp/whatgrew/releases) and start it in a terminal.
